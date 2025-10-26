@@ -1,0 +1,13 @@
+import java.util.Scanner;
+class inputclassstructure2 {
+    public static void main(String[] args) {
+        Scanner scn = new Scanner(System.in);
+        int num = scn.nextInt();
+
+        if (num >10){
+            System.out.println("yes im greater");
+        }else{
+            System.out.println("Sorry i Feel bad");
+        }
+    }
+        }
